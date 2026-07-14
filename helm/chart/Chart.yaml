@@ -1,13 +1,13 @@
 ---
 apiVersion: v2
-name: shadowbroker
+name: shadowz
 version: 0.9.82
 appVersion: "0.9.82"
-description: simple shadowbroker installation
+description: simple shadowz installation
 type: application
 
 dependencies:
   - name: app-template
-    alias: shadowbroker
+    alias: shadowz
     version: ~4
     repository: https://bjw-s-labs.github.io/helm-charts/

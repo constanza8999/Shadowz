@@ -1,8 +1,8 @@
 {
-  "name": "@shadowbroker/desktop-shell",
+  "name": "@shadowz/desktop-shell",
   "version": "0.9.83",
   "private": true,
-  "description": "ShadowBroker desktop shell packaging, runtime bridge, and release tooling",
+  "description": "Shadowz desktop shell packaging, runtime bridge, and release tooling",
   "scripts": {
     "typecheck": "tsc --noEmit",
     "build:desktop": "node ./scripts/run-desktop-build.cjs",
